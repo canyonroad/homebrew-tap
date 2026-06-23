@@ -1,6 +1,6 @@
 cask "agentsh" do
-  version "0.20.4"
-  sha256 "8cb7325b48872a1e5e12bb6a2455417c78c23018958418b11675f9034368a649"
+  version "0.20.5"
+  sha256 "5e914e0a10910ce24d8df3eac14201fa4983aa28405ac396e52c95001e7cf0e9"
 
   url "https://github.com/canyonroad/agentsh/releases/download/v#{version}/AgentSH-v#{version}.dmg"
   name "AgentSH"
